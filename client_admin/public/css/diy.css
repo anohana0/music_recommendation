@@ -1,0 +1,899 @@
+ /*background-image: repeating-radial-gradient(rgb(236, 237, 240), #6a9c78 55%) !important; */
+ /*#6a9c78 */
+
+ /* background-image: repeating-radial-gradient(#6a9c78, rgb(243, 244, 247) 65%) !important; */
+
+ /* 按钮 */
+ /* 查询按钮*/
+
+ /* 重置按钮 */
+ .el-main .el-button--default {
+
+   background-color: #c4e3cb !important;
+
+   color: #333;
+
+   font-size: 16px;
+   border-radius: 20px;
+   margin-right: 1.875rem !important;
+ }
+
+ .el-main .el-button--default:hover {
+  color: #333;
+ }
+
+ /* 添加按钮 */
+ .el-main .el-button--default.el-button--primary {
+   font-size: 16px;
+   background-color: #6a9c78 !important;
+   color: #fff !important;
+   border-radius: 20px;
+   font-family: auto;
+   border: none !important;
+    margin-right: 4px !important;
+ }
+ .el-main .el-button--primary {
+   font-size: 16px;
+   background-color: #6a9c78 !important;
+   color: #fff !important;
+   border-radius: 20px;
+   font-family: auto;
+   border: none !important;
+   margin-left: 0px !important;
+ }
+ /* 删除按钮 */
+ .el-main .el-button--danger.el-button {
+   background-color: #c4e3cb !important;
+   color: #333 !important;
+
+   font-size: 16px;
+   border-radius: 20px;
+   margin-left: 15px;
+   border: none !important;
+ }
+
+ .el-pager li.active {
+   color: #6a9c78 !important;
+
+ }
+
+ /* 自定义模块编辑和跨表按钮 */
+ .el-main .el-button--success {
+   /* background-color:#FDFDFD !important; */
+
+
+   font-size: 16px;
+   background-color: #6a9c78 !important;
+   color: #fff !important;
+   border-radius: 20px;
+   font-family: auto;
+ }
+
+ /* 按钮鼠标未移入样式 */
+
+ #app .el-button--primary.is-plain {
+   background-color: #FDFDFD;
+
+
+   color: #333333;
+
+   font-size: 16px;
+   /* padding: 0!important; */
+   margin-top: 10px !important;
+   margin-bottom: 10px !important;
+   margin-right: 10px !important;
+   margin: 0 !important;
+ }
+
+/* thead th .cell {
+   font-size: 16px;
+   color: #6a9c78;
+ } */
+
+ .el-image {
+ /*  border-radius: 50%; */
+ height: 100%;
+ width: 100%;
+ }
+
+ /* 按钮鼠标移入样式 */
+
+ #app .el-button--primary.is-plain:hover {
+   background-color: pink;
+
+
+   color: #333333;
+
+   font-size: 16px;
+ }
+
+ body {
+   font-family: "Verdana", "Times New Roman", Cursive;
+ }
+
+ /* 表单内文字 */
+ form label {
+   font-size: 16px !important;
+   color: #2d4059;
+ }
+
+ /* 输入框 */
+ article main form input {
+   border-radius: 10px !important;
+   background-color: #FFFFFF;
+   /* border: 2px solid #6a9c78 !important; */
+   color: #6a9c78 !important;
+ }
+
+ /* 鼠标移入时输入框样式 */
+ article main form input:hover {
+   /* 	border: 1px solid #f07b3f !important; */
+ }
+
+ /* 列表页外层 */
+
+ article main .el-table {
+   /* border-radius: 20px !important; */
+ }
+
+
+
+
+
+
+
+
+
+
+ /* 账号密码盒子 */
+ .sign_in .form .el-form-item {
+
+   width: 206px;
+   /* margin-right: 3rem !important; */
+   /* margin-top: 2.5rem; */
+   float: left;
+   margin-bottom: 16px;
+   margin-left: 8px;
+   display: flex;
+
+ }
+
+ .sign_in .form .el-form-item .el-form-item__content {
+   margin: 0 !important;
+ }
+
+
+
+
+ /*  */
+
+ /* 登录页  登录框 注册框 忘记密码框 input框左侧label字体样式*/
+
+ .sign_in .form label {
+   font-size: 15px !important;
+   font-weight: 600;
+   color: #6a9c78 !important;
+   /* writing-mode: initial !important; */
+   width: 140px !important;
+   text-align: center;
+   padding: 0;
+   font-family: auto;
+   display: inline-block;
+   text-align: right;
+   margin-right: 4px;
+ }
+
+
+
+ /* 登录页  登录框 注册框 忘记密码框 左侧账号*隐藏 */
+ .sign_in .form label:before {
+   /* 隐藏*号 */
+  /* display: none; */
+   /* 字体[排向] */
+
+ }
+
+ /* 登录页  登录框 注册框 忘记密码框 左侧账号加： */
+ .sign_in .form label:after {
+   /* 内容 */
+   content: ":";
+   /* 字体[排向] */
+   /* writing-mode: vertical-rl; */
+ }
+
+ /* 登录页  登录框 注册框 忘记密码框 input输入框 */
+ .sign_in .form input {
+   /* 圆角边框 */
+   /* border-radius: 5px !important; */
+   /* border: 1px solid #ff5722 ; */
+   /*   边框阴影 */
+   /* box-shadow: 0px 0px 20px 10px #ccc; */
+   /* 外边距
+    /* margin: 10px 10px 10px 10px; */
+   /* 内边距 */
+   /* padding: 10px 10px 10px 10px; */
+   /* 内部字体颜色 */
+   /*    color: #edf798; */
+   /* 盒子透明度 */
+   /* opacity: 0.8; */
+   /* 背景颜色 */
+   /* background-color: #fff !important; */
+   /* 宽度 */
+   /* width: 100%; */
+   /* 高度 */
+   /* height: 100x; */
+   /*文字摆放位置*/
+   /* text-align: left !important; */
+   /* 边框 */
+   /* border: 2px solid #6a9c78; */
+   color: #6a9c78 !important;
+   /* height: 30px; */
+ }
+
+ /* 鼠标移入时样式 */
+ .sign_in .form input:hover {
+   /* border: 1px solid #f07b3f !important; */
+ }
+
+ /* 登录界面登录注册按钮 */
+ .sign_in .el-button {
+
+   background: #c4e3cb !important;
+   /* background: #190157 !important; */
+   
+   color: #35b0ab !important;
+   font-family: "agency fb";
+   font-size: 1rem;
+   width: 90px !important;
+   text-align: center;
+   padding: 0;
+   height: 40px;
+   line-height: 40px;
+   margin-left: 15px;
+   border: 2px solid #6a9c78 !important;
+  
+ }
+
+ .sign_in .el-button:hover {
+   border: 1px solid #6a9c78;
+ }
+
+ /* 登录页忘记密码 */
+ .sign_in .btns:last-child {
+   /* border-radius: 5px; */
+   /* background: #190157 !important; */
+  /* background: transparent !important; */
+   border: none;
+   color: #35b0ab;
+   font-family: "auto";
+   font-size: 1.2rem;
+   width: 290px !important;
+   text-align: center;
+   padding: 0;
+   height: 40px;
+   line-height: 40px;
+   /* left: 513px !important; */
+   margin-left: 300px;
+   margin-top: 30px;
+ 
+
+ }
+
+ .sign_in .btns:nth-child(1) {
+   margin-left: 20px;
+ }
+
+ /* 登录页  忘记密码框内 取消 字体样式*/
+
+ /* 忘记密码页发送验证码按钮 */
+ .sign_in .el-input-group__append button {
+   color: #6a9c78 !important;
+   border-radius: 1rem !important;
+   width: 76px !important;
+
+
+ }
+
+ .sign_in .el-input__inner {
+   margin-right: 40px !important;
+ }
+
+
+ /* --------------------------------------------------------------- */
+ /* vue后台列表 外框背景色 ////////////////////////*/
+ .page {
+   /* 背景色 */
+  background: url(../img/bg.jpg) no-repeat !important;
+  /* 背景图大小 */
+  background-size: 100% 100% !important;
+
+ }
+
+.bg{
+	background: transparent !important;
+}
+ /* 左侧导航栏 样式  */
+ /* 左侧导航栏颜色 */
+ #app .page .side {
+   /* 背景颜色 */
+   background: transparent !important;
+   /* 边框 */
+   /*   border-right: 2px solid #BD8387; */
+  width: 180px;
+   border-right: 5px solid #6a9c78;
+ }
+
+ /* 导航栏首页盒子 */
+ #app .page .side .el-menu-item {
+   /* background-color: #6a9c78 !important;
+   color: #fff !important;
+   font-size: 20px !important;
+   font-family: auto;
+   text-align: center !important; */
+ }
+
+ /* 导航栏主类背景色 */
+ #app .page .side .el-submenu__title {
+   margin-bottom: 10px;
+  background:transparent !important;
+   font-family: auto;
+   color: #333 !important;
+   margin-top: 20px;
+   border-radius: 20px;
+   height: 40px;
+   line-height: 30px;
+   padding: 0 !important;
+   text-align: center;
+   padding-left: 10px !important;
+  border:5px solid  #fff1bc;
+  border-top: none;
+ }
+
+ /* 导航栏主类文字样式 */
+ #app .page .side .el-submenu__title span {
+   color: #333;
+   font-size: 1.0625rem;
+   /* font-weight: 600; */
+
+ }
+
+ /* 导航栏子类外框背景色 */
+ #app .page .side .el-submenu .el-menu {
+   background-color: transparent !important;
+ }
+
+ /* 左侧导航栏盒子内分支导航样式 */
+
+ #app .page .side .el-submenu li {
+   color:#6a9c78 !important;
+   margin: 0px !important;
+   padding: 0 0 0 45px !important;
+   text-align: center;
+   height: 40px !important;
+   line-height: 40px !important;
+   width: 180px !important;
+   min-width: 100px !important;
+   font-size: 16px !important;
+   background: transparent !important;
+   border-bottom: 3px solid #c4e3cb;
+   text-align: left !important;
+   /* border-radius: 20px; */
+   margin-bottom: 0.625rem !important;
+ }
+
+ /* 左侧导航栏选中文字样式 */
+
+ #app .page .side .el-menu-item.is-active,
+ #app .page .side .el-menu-item {
+   background-color:  #6a9c78!important;
+   color: #FFF1BC !important;
+   font-size: 20px !important;
+   font-family: auto !important;
+   text-align: left !important;
+   height: 40px;
+   line-height: 40px;
+   width: 180px !important;
+   min-width: 100px !important;
+  border-radius: 10px;
+ }
+
+ #app .page .side .el-menu-item.is-active {
+   font-size: 20px !important;
+   text-align: left !important;
+   color: #fff !important;
+  
+ }
+
+
+ /* 左侧导航栏 首页图标 样式  */
+ #app .page .side .el-icon-s-home {
+   /*文字摆放位置*/
+   /*  text-align: left !important; */
+   /* 文字大小 */
+   /* font-size: 50px !important; */
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   color: #6c737e !important;
+   display: none;
+ }
+
+
+ /* 左侧导航栏 未选中时图标样式  样式  */
+ #app .page .side i {
+   /*文字摆放位置*/
+   /* text-align: left !important; */
+   /* 文字大小 */
+   /* font-size: 50px !important; */
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   color: #6a9c78;
+   display: none;
+ }
+
+ /* 左侧导航栏缩进 菜单外盒子 */
+ .el-menu--vertical {
+   /* 背景颜色 */
+   background-color: #30333A !important;
+ }
+
+ /* 左侧导航栏缩进 菜单内盒子 */
+ .el-menu--vertical .el-menu {
+   background-color: #30333A !important;
+ }
+
+ /* 左侧导航栏缩进 菜单单条盒子 */
+ .el-menu--vertical .el-menu-item {
+   /* 背景颜色 */
+   background-color: #0E82CF !important;
+   /* 下边框 */
+   /*   border-bottom: 1px solid #f07b3f; */
+   /* 圆角 */
+   /* border-radius: 1.25rem; */
+   /* 下外边距 */
+   /*  margin: 10px; */
+   /* 文字颜色 */
+   color: #ffffff !important;
+   /* 文字大小 */
+   font-size: 1rem;
+   /* 边框 */
+   /* border: 2px dotted #6eb6ff; */
+   /* 文本对齐方式 */
+   text-align: center;
+   /* 宽度 */
+   width: 100%;
+ }
+
+ /* 鼠标点击以后样式 */
+ .el-menu--vertical .el-menu-item:hover {
+   display: block;
+   background-color: #1E628F !important;
+   color: #ffffff !important;
+   /* font-size: 1.5rem; */
+   /* font-weight: 600; */
+ }
+
+ /* 顶部栏 样式 */
+ #app header {
+   /* 背景 */
+   background-color: transparent;
+border-bottom: 5px solid #6a9c78;
+
+
+ }
+
+ /* 右侧内容区 */
+
+ #app .page article {
+   /*  背景颜色 */
+   background: transparent !important;
+ }
+
+ /* 隐藏导航栏左侧图标 */
+ #app header .action_left {
+   display: none;
+ }
+
+ /*  顶部栏内 左边图标样式 */
+ #app header .action_left .el-icon-menu {
+   /*文字摆放位置*/
+   /* text-align: left !important; */
+   /* 文字大小 */
+   /* font-size: 50px !important; */
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   color: #7F4853;
+   /* display: none; */
+ }
+
+ /*  顶部栏内 左边图标样式  点击后样式*/
+ /* #app header .action_left .el-icon-s-grid{
+	 color: #FF6666;
+} */
+ /*  顶部栏内 右边头像样式 */
+
+ #app header .action_right .el-dropdown .el-avatar {
+   /* 圆角边框 */
+   /* border-radius: 50% !important; */
+   /* 边框阴影 */
+   /* box-shadow: 0px 0px 20px 10px #ccc; */
+   /* 外边距 */
+   margin: 0px 10px;
+   /* 内边距 */
+   /* padding: 10px 10px 10px 10px; */
+   /* 内部字体颜色 */
+   /* color: #00A4FF; */
+   /* 盒子透明度 */
+   /* opacity: 0.8; */
+   /* 背景颜色 */
+   /* background-color: #000000 !important; */
+   /* 宽度 */
+   /* width: 100px; */
+   /* 高度 */
+   /* height: 100x; */
+   /* border: 2px  dotted  #6eb6ff !important; */
+ }
+
+ /*  顶部栏内 右边用户id字体样式 */
+
+ #app header .action_right .el-dropdown span:nth-child(2) {
+   /*文字摆放位置*/
+   /* text-align: left !important; */
+   /* 文字大小 */
+   font-size: 22px !important;
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   color: #333;
+ }
+
+ /* 点击头像 下拉框*/
+ .el-dropdown-menu {
+   background-color: #c6d8fd !important;
+   /*    border:1px solid #F4C2C2 !important; */
+
+ }
+
+ .el-dropdown-menu__item--divided:before {
+   /* background-color: #6a9c78 !important; */
+ }
+
+ .el-dropdown-menu__item--divided {
+   /* border: 1px solid #D3a29f !important; */
+ }
+
+ .el-dropdown-menu::after {
+   /*    content: none !important; */
+ }
+
+ /* 个人信息 页面大盒子*/
+ #app #user_info .card {
+   /* 背景颜色 */
+   background-color: #f9f8ed !important;
+   /* 宽度 */
+   width: 60%;
+   /* 颜色 */
+   margin: 0 auto;
+ }
+
+ /* 个人信息标题 */
+ #app #user_info .card .text-center {
+   /* 文本颜色 */
+   text-align: center;
+   /* 下边距 */
+   margin-bottom: 20px;
+
+ }
+#app #user_info .el-button--primary{
+	 background-color: #6a9c78 !important;
+}
+ /* 修改密码 */
+ #app #user_password .card {
+   /* 背景颜色 */
+   background-color: #f9f8ed !important;
+   /* 宽度 */
+   width: 60%;
+   /* 颜色 */
+   margin: 0 auto;
+ }
+ #app #user_password .el-button--primary{
+	 background-color: #6a9c78 !important;
+}
+ /* 个人信息标题 */
+ #app #user_password .text-center {
+   /* 文本颜色 */
+   text-align: center;
+   /* 下边距 */
+   margin-bottom: 20px;
+ }
+
+
+
+ /* ---------------------------------- */
+
+ /* 首页 ‘欢迎使用后台管理系统’ 字体样式 */
+
+ #root_index .container-fluid .root_index_title {
+   /*文字摆放位置*/
+   /* text-align: left !important; */
+   /* 文字大小 */
+   /*  font-size: 100px !important; */
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   /* color: #0000FF; */
+ }
+
+ /* 首页 订单展示框 样式 */
+
+ #root_index .container-fluid .card {
+   /* 圆角边框 */
+   /*   border-radius: 30px !important; */
+   /* 边框阴影 */
+   /* box-shadow: 0px 0px 20px 10px #ccc; */
+   /* 外边距 */
+   /* margin: 50px; */
+   /* 内边距 */
+   /* padding: 10px 10px 10px 10px; */
+   /* 内部字体颜色 */
+   /* color: #00A4FF; */
+   /* 盒子透明度 */
+   /* opacity: 0.8; */
+   /* 背景颜色 */
+   background-color: #FFFFFF !important;
+   /* 	border: 2px dotted #6a9c78 ; */
+   /* 宽度 */
+   /* width: 80%; */
+   /* 高度 */
+   /* height: 100x; */
+ }
+
+ /* 首页 订单展示框 字体样式 */
+
+ #root_index .container-fluid .card div {
+   /*文字摆放位置*/
+   text-align: center !important;
+   /* 文字大小 */
+   /* font-size: 50px !important; */
+   /* font-weight: 600; */
+   /* 字体倾斜 */
+   /* font-style:oblique; */
+   /* 下划线 */
+   /* text-decoration:underline; */
+   /* 下划线颜色 */
+   /* text-decoration-color: #00a4ff; */
+   /* 文字颜色 */
+   color: #6a9c78;
+ }
+
+ /*----------------------------------------------------------------------  */
+ /* 列表页  查询字段名称 文字样式*/
+ .el-form-item__label {
+   /* 颜色 */
+   color: #6a9c78 !important;
+   /* 字体大小 */
+   font-size: 16px !important;
+
+ }
+
+ /* -----------------------------------------------------------------*/
+ /* 列表表格样式 */
+
+
+ .el-table th,.el-table tr {
+ border-top-width: 1px;
+ border-top-style: solid;
+ border-top-color: rgb(235, 242, 224);
+ }
+ .el-table {
+ border-bottom-width: 1px;
+ border-bottom-style: solid;
+ border-bottom-color: rgb(235, 242, 224);
+ }
+ 
+ /* Padding and font style */
+ .el-table td, .el-table th {
+ padding: 5px 10px;
+ font-size: 14px;
+ font-family: Verdana;
+ color: rgb(149, 170, 109);
+ }
+ 
+ /* Alternating background colors */
+ .el-table tr:nth-child(even) {
+ background: rgb(230, 238, 214)
+ }
+ .el-table tr:nth-child(odd) {
+ background: #FFF
+ }
+
+ .el-dropdown-menu {
+   background: #fff !important;
+ }
+
+ .el-dropdown-menu .el-dropdown-menu__item {
+   list-style: none;
+   line-height: 70px;
+   height: 70px;
+   padding: 0 20px;
+   margin: 0;
+   font-size: 14px;
+   color: #fff !important;
+   cursor: pointer;
+   outline: 0;
+   background: #6a9c78 !important;
+   display: block !important;
+   font-family: auto;
+ }
+
+ /* 登录页  登录框 注册框 忘记密码框*/
+
+ .sign_in .form {
+   /* margin-right: 150px !important; */
+   /* margin-top: 120px !important; */
+   /* opacity: 1; */
+   /* background-color: #FFFFFF; */
+   background-color:rgb(247, 242, 242) !important;
+   border: 8px solid #6a9c78;
+   /* background-size: 100% 100% !important; */
+   /* border: 5px solid #00bbf0; */
+   width: 690px !important;
+   max-width: none !important;
+   /* height: 550px; */
+  border-top-left-radius: 10rem !important;
+    border-bottom-right-radius: 10rem !important;
+   /* line-height: 800px; */
+   /* position: relative; */
+   margin-top: 150px !important;
+   /* transform-style: preserve-3d; */
+   padding: 50px 100px 60px 100px !important;
+/*   border-top-right-radius: 10% !important;
+     border-bottom-left-radius: 10% !important; */
+ }
+
+ /* 登录页  登录框 注册框 忘记密码框 顶部标题*/
+
+ .sign_in .form h1 {
+   text-align: center !important;
+   font-size: 28px !important;
+   color: #333;
+   width: 350px;
+   height: 80px;
+   line-height: 80px;
+   font-family: auto;
+ /*  border-top-left-radius: 50% !important;
+    border-top-left-radius: 50%; */
+ /*  border: 6px solid #6a9c78; */
+   /* background-image: linear-gradient(to bottom, rgb(243, 219, 219), rgb(167, 150, 2)) !important; */
+   /* margin-left: -100px; */
+   margin-bottom: 80px;
+   /* margin-top: -200px; */
+ /* position: absolute; */
+ 
+   margin-left: 75px;
+ /*  animation: rotate 3s infinite; */
+ border-bottom: 5px solid #6a9c78;
+ }
+
+/* @-webkit-keyframes rotate {
+   from {
+     transform: rotateZ(0deg)
+   }
+
+   to {
+     transform: rotateZ(360deg)
+   }
+ }
+ */
+ 
+ .el-form-item__content,
+ .el-form-item__label,
+ #app #user_password .text-center {
+   color:  #6a9c78 !important;
+ }
+
+ .el-button--primary {
+   background: transparent !important;
+   color: #fff !important;
+   border: 1px solid #fff !important;
+ }
+
+
+
+
+
+ .image-slot,
+ .image-slot img {
+   height: 100px !important;
+   max-height: 100px !important;
+ }
+ .image-slot img {
+	 border-radius: 0 !important;
+ }
+ #app .page {
+   display: block !important;
+ }
+
+ .side {
+ /*  float: right !important; */
+
+
+   
+   
+ }
+
+ main {
+   width: auto !important;
+ }
+
+
+ .el-message-box__btns .el-button--primary{
+ 	 background-color: #6a9c78 !important;
+ }
+ .ql-editor{
+ 	 color: #333333;
+ }
+ #app input{
+	 border: 2px solid #6a9c78 !important;
+	 background-color: transparent !important;
+	 border-top: none !important;
+	 border-left: none !important;
+	 border-radius: 0.625rem  !important;
+ } 
+ .el-table{
+	 background-color: transparent !important;
+ }
+ /* 注册登陆忘记密码页 */
+#app .sign_in {
+   /* 界定盒子大小即为边框大小 */
+   box-sizing: border-box;
+   /* 高度为可视化 */
+   height: 100vh;
+   /* 内边框 */
+   padding: .5rem;
+   /* 宽度 */
+   width: 100% !important;
+   /* 背景图片 */
+   background-image: url(../img/login_bg.jpg) no-repeat !important;
+   /* 背景图大小 */
+   background-size: 100% 100% !important;
+   /* position: relative; */
+   /* background-image: repeating-radial-gradient(#6a9c78, rgb(79, 224, 75) 10%, rgb(243, 244, 247) 15%) !important; */
+ 
+ }
+
+ .el-main .el-image{
+ 	 width: 100%;
+ 	 height: 100%;
+  }
+  .el-avatar.el-avatar--circle img{
+ 	 width: 100%;
+ 	 height: 100%;
+  }

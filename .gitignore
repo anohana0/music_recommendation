@@ -1,0 +1,16 @@
+node_modules/
+
+client_admin/dist/
+client_home/dist/
+server/target/
+.idea/
+.vscode/
+*.iml
+desktop.ini
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.cache
+.env
+.env.*
